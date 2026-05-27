@@ -1,0 +1,15 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^redexcom\.com\.ve$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.redexcom\.com\.ve$
+RewriteRule ^/?$ "https\:\/\/redexcom\.com\/" [R=301,L]
+RewriteCond %{HTTP_HOST} ^redexcom\.net\.ve$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.redexcom\.net\.ve$
+RewriteRule ^/?$ "https\:\/\/redexcom\.com\/" [R=301,L]
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
